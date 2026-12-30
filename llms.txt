@@ -1,0 +1,43 @@
+# Dilanka Kasun
+
+> Dilanka Kasun is Co-Founder and CEO of Chakra Labs, an AI and Robotics company in Kurunegala, Sri Lanka. He is a cognitive systems engineer who builds voice AI, computer vision and Robotics for agriculture, telecom and industry, and leads the company's Chakra Robotics platform.
+
+Official website: https://dilankakasun.com/
+
+## Profile
+
+- Role: CEO and Cognitive Systems Engineer, Co-Founder of Chakra Labs
+- Company: Chakra Labs (PVT) LTD, founded in 2024 with Tharindu Sathsara (COO). Team page: https://chakralabsai.com/team/
+- Education: Engineering Technology undergraduate, Faculty of Technology, University of Ruhuna
+- Based in: Galle, Sri Lanka
+- Co-founder's website: https://tharindusathsara.com/
+
+## Robotics Dilanka leads
+
+- [Chakra Robotics](https://chakralabsai.com/product/chakra-robotics/): Chakra Labs' platform for agriculture robots and IIoT, started February 2025
+- [EcoBot](https://chakralabsai.com/projects/ecobot-gen2-agricultural-robot/): a greenhouse robot that checks plant health with AI and reports to a live dashboard, in field testing
+- [Smart Girth](https://chakralabsai.com/projects/smart-girth-system-rubber-census/): Bluetooth calipers, an app and a map dashboard that replace paper tree measuring on rubber estates
+
+## Services built on Chakra Labs voice AI
+
+- [Govimithuru](https://chakralabsai.com/projects/govi-mithuru-voice-ai/): farming advice on hotline 616, with Dialog Axiata and the University of Ruhuna
+- [Sayuru AI](https://chakralabsai.com/projects/sayuru-voice-ai-fisheries/): fisheries helpline 828, with Dialog Axiata
+- [Travel Sri Lanka](https://chakralabsai.com/projects/travel-sri-lanka-voice-ai-hotline/): tourist hotline 011 778 8288, with Dialog Axiata and the Ruhunu Tourist Bureau
+
+Company results on live phone lines: more than 50,000 calls answered, more than 100,000 minutes of conversation, average caller rating 4.5 out of 5.
+
+## Writing
+
+- [Smart Girth Measuring Device for Monitoring Immature Rubber Plantations](https://chakralabsai.com/research/smart-girth-measuring-device-immature-rubber/) (September 2026, co-author)
+- [One Engine, Many Hotlines](https://chakralabsai.com/blog/one-engine-many-hotlines/) (October 2026, with the Chakra Labs team)
+- [A data collection standard for Sinhala agricultural speech](https://chakralabsai.com/research/sinhala-farmer-speech-data-standard/) (September 2026)
+- [Building a Sinhala voice pipeline for phone calls](https://chakralabsai.com/research/sinhala-voice-pipeline-for-phone-calls/) (September 2026)
+- [Training a Sinhala text-to-speech voice](https://chakralabsai.com/research/sinhala-text-to-speech-voice/) (September 2026)
+- [Training a Sinhala speech-to-text model](https://chakralabsai.com/research/sinhala-speech-to-text-training/) (September 2026)
+
+## Contact
+
+- Email: info@chakralabsai.com
+- Phone: +94 77 678 2251
+- LinkedIn: https://www.linkedin.com/in/dilanka-kasun/
+- GitHub: https://github.com/DilankaKasun

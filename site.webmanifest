@@ -1,0 +1,13 @@
+{
+  "name": "Dilanka Kasun",
+  "short_name": "Dilanka",
+  "description": "Co-Founder and CEO of Chakra Labs",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#15191d",
+  "theme_color": "#15191d",
+  "icons": [
+    { "src": "/assets/img/founder/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/founder/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
