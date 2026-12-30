@@ -297,7 +297,7 @@ input, textarea { width: 100%; background: var(--inner); border: 1px solid var(-
 input:focus, textarea:focus { border-color: var(--accent); }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 4px 8px 8px; font-size: 12.5px; }
-footer a { margin-left: 14px; }
+footer a { display: inline-block; margin-left: 10px; padding: 6px 4px; }
 footer a:first-child { margin-left: 0; }
 footer a:hover { color: var(--accent); }
 
