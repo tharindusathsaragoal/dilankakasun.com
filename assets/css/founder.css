@@ -1,4 +1,4 @@
-/* Personal profile. Cool charcoal panels, one teal accent, Poppins. */
+/* Personal profile. Cool charcoal panels, one blue accent, Poppins. */
 
 :root {
     --page: #15191d;
@@ -6,22 +6,22 @@
     --inner: #272d33;
     --line: #343b42;
     --grid: rgba(255, 255, 255, .045);
-    --accent: #19c2a8;
-    --accent-btn: #09806f;
+    --accent: #5b9dff;
+    --accent-btn: #1d63d8;
     --head: #ffffff;
     --text: #a6aeb6;
     --radius: 20px;
 }
 
 :root.light {
-    --page: #ecf2f0;
+    --page: #ecf1f6;
     --panel: #ffffff;
-    --inner: #f0f5f4;
-    --line: #d9e4e1;
+    --inner: #f0f4f9;
+    --line: #dae2ec;
     --grid: rgba(0, 0, 0, .05);
-    --accent: #08786a;
-    --head: #0f1514;
-    --text: #4f5a58;
+    --accent: #1a5fd0;
+    --head: #0f1318;
+    --text: #505a68;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -209,7 +209,7 @@ main { display: flex; flex-direction: column; gap: 24px; min-width: 0; }
 
 .hero-photo { position: relative; align-self: end; max-width: 320px; width: 100%; justify-self: center; }
 .hero-photo svg { position: absolute; inset: 8% -4% auto -4%; width: 108%; fill: none; stroke: var(--line); stroke-width: 9; }
-:root:not(.light) .hero-photo svg { stroke: #3b4a4c; }
+:root:not(.light) .hero-photo svg { stroke: #3a4656; }
 .hero-photo img { position: relative; width: 100%; height: auto; -webkit-mask-image: linear-gradient(#000 93%, transparent); mask-image: linear-gradient(#000 93%, transparent); }
 
 .focus {
